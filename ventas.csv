@@ -1,0 +1,501 @@
+cod_cliente,medio de compra,producto,cantidad,precio,fecha,region
+C001,Online,Vestido,1,35.0,2025-07-22,Oeste
+C002,Tienda Fisica,Camisa Formal,2,60.0,2025-10-13,Este
+C003,Tienda Fisica,Camisa Formal,2,60.0,2024-11-20,Norte
+C004,Tienda Fisica,Pantalon,2,45.0,2025-01-14,Este
+C005,Tienda Fisica,Camisa Formal,2,60.0,2025-02-24,Oeste
+C006,Tienda Fisica,Chaqueta,1,80.0,2025-06-19,Oeste
+C007,Tienda Fisica,Sueter,3,40.0,2024-12-02,Este
+C008,Online,Camiseta,1,20.0,2024-11-27,Norte
+C009,Online,Camiseta,3,20.0,2025-01-14,Este
+C010,Online,Camisa Formal,2,60.0,2025-04-24,Oeste
+C011,Tienda Fisica,Camisa Formal,3,60.0,2025-07-10,Norte
+C012,Tienda Fisica,Chaqueta,3,80.0,2025-04-19,Norte
+C013,Tienda Fisica,Jeans,2,50.0,2025-06-16,Oeste
+C014,Tienda Fisica,Pantalon,2,45.0,2025-04-14,Sur
+C015,Online,Vestido,2,35.0,2025-04-03,Este
+C016,Tienda Fisica,Camiseta,1,20.0,2025-07-02,Sur
+C017,Online,Camisa Formal,2,60.0,2025-04-19,Norte
+C018,Tienda Fisica,Sueter,2,40.0,2025-01-23,Sur
+C019,Tienda Fisica,Jeans,2,50.0,2025-10-27,Sur
+C020,Tienda Fisica,Camisa Formal,2,60.0,2025-06-09,Este
+C021,Online,Jeans,3,50.0,2025-04-15,Este
+C022,Online,Chaqueta,3,80.0,2025-10-18,Oeste
+C023,Tienda Fisica,Camiseta,3,20.0,2025-03-30,Norte
+C024,Tienda Fisica,Chaqueta,1,80.0,2025-05-11,Norte
+C025,Online,Sueter,3,40.0,2025-03-29,Sur
+C026,Tienda Fisica,Camisa Formal,1,60.0,2025-08-14,Norte
+C027,Tienda Fisica,Traje,2,150.0,2025-05-10,Oeste
+C028,Online,Camisa Formal,1,60.0,2024-11-11,Oeste
+C029,Tienda Fisica,Camiseta,3,20.0,2025-07-22,Norte
+C030,Tienda Fisica,Vestido,2,35.0,2025-05-14,Este
+C031,Online,Sueter,1,40.0,2025-04-23,Este
+C032,Online,Camiseta,1,20.0,2024-12-17,Oeste
+C033,Tienda Fisica,Pantalon,2,45.0,2025-10-13,Este
+C034,Online,Jeans,2,50.0,2025-04-10,Sur
+C035,Tienda Fisica,Vestido,1,35.0,2025-08-07,Este
+C036,Online,Sueter,1,40.0,2025-01-24,Este
+C037,Online,Vestido,3,35.0,2025-04-29,Oeste
+C038,Online,Camisa Formal,2,60.0,2025-04-05,Sur
+C039,Online,Blusa,1,25.0,2025-03-18,Sur
+C040,Online,Chaqueta,1,80.0,2025-05-03,Este
+C041,Online,Pantalon,2,45.0,2025-02-27,Norte
+C042,Tienda Fisica,Sueter,1,40.0,2025-02-07,Norte
+C043,Tienda Fisica,Chaqueta,1,80.0,2025-10-26,Oeste
+C044,Tienda Fisica,Traje,3,150.0,2024-10-30,Sur
+C045,Online,Jeans,2,50.0,2025-01-29,Sur
+C046,Online,Traje,2,150.0,2025-08-04,Este
+C047,Tienda Fisica,Chaqueta,3,80.0,2025-03-07,Norte
+C048,Tienda Fisica,Sueter,2,40.0,2025-06-26,Norte
+C049,Online,Vestido,3,35.0,2025-08-18,Norte
+C050,Online,Jeans,3,50.0,2024-11-16,Oeste
+C051,Online,Traje,3,150.0,2024-11-20,Sur
+C052,Tienda Fisica,Camiseta,3,20.0,2024-12-09,Oeste
+C053,Tienda Fisica,Chaqueta,1,80.0,2025-08-04,Norte
+C054,Online,Vestido,3,35.0,2025-01-07,Sur
+C055,Tienda Fisica,Pantalon,3,45.0,2025-06-20,Este
+C056,Online,Traje,3,150.0,2024-12-20,Oeste
+C057,Online,Blusa,3,25.0,2025-08-29,Sur
+C058,Online,Sueter,1,40.0,2025-09-11,Oeste
+C059,Tienda Fisica,Chaqueta,1,80.0,2025-04-12,Sur
+C060,Online,Chaqueta,2,80.0,2025-06-15,Norte
+C061,Online,Blusa,1,25.0,2025-07-15,Sur
+C062,Tienda Fisica,Sueter,2,40.0,2025-10-10,Sur
+C063,Online,Sueter,3,40.0,2025-04-29,Sur
+C064,Tienda Fisica,Blusa,2,25.0,2025-03-01,Sur
+C065,Online,Jeans,2,50.0,2025-07-01,Norte
+C066,Tienda Fisica,Pantalon,1,45.0,2025-03-15,Norte
+C067,Tienda Fisica,Camiseta,2,20.0,2025-02-18,Oeste
+C068,Tienda Fisica,Chaqueta,3,80.0,2025-10-18,Norte
+C069,Tienda Fisica,Blusa,3,25.0,2025-08-16,Sur
+C070,Tienda Fisica,Chaqueta,3,80.0,2025-03-07,Este
+C071,Tienda Fisica,Camisa Formal,2,60.0,2025-01-18,Norte
+C072,Online,Vestido,1,35.0,2024-10-29,Norte
+C073,Online,Vestido,1,35.0,2025-09-08,Este
+C074,Online,Vestido,1,35.0,2025-03-18,Oeste
+C075,Online,Jeans,2,50.0,2025-07-24,Oeste
+C076,Online,Jeans,2,50.0,2025-05-23,Sur
+C077,Tienda Fisica,Pantalon,3,45.0,2025-01-18,Este
+C078,Tienda Fisica,Pantalon,2,45.0,2025-07-11,Este
+C079,Online,Traje,2,150.0,2025-10-02,Este
+C080,Tienda Fisica,Jeans,3,50.0,2025-01-31,Oeste
+C081,Online,Pantalon,3,45.0,2024-12-17,Sur
+C082,Online,Camiseta,3,20.0,2025-05-09,Sur
+C083,Tienda Fisica,Sueter,2,40.0,2025-06-01,Sur
+C084,Tienda Fisica,Chaqueta,1,80.0,2025-05-02,Sur
+C085,Tienda Fisica,Chaqueta,1,80.0,2024-11-22,Este
+C086,Tienda Fisica,Camisa Formal,3,60.0,2025-09-02,Sur
+C087,Tienda Fisica,Sueter,1,40.0,2024-11-15,Norte
+C088,Tienda Fisica,Blusa,3,25.0,2025-08-16,Oeste
+C089,Tienda Fisica,Jeans,3,50.0,2025-01-14,Este
+C090,Online,Sueter,3,40.0,2025-08-07,Oeste
+C091,Tienda Fisica,Traje,2,150.0,2025-08-24,Sur
+C092,Online,Blusa,2,25.0,2025-09-30,Sur
+C093,Online,Chaqueta,3,80.0,2025-04-19,Sur
+C094,Online,Jeans,1,50.0,2025-01-16,Sur
+C095,Online,Jeans,1,50.0,2025-08-18,Norte
+C096,Tienda Fisica,Jeans,2,50.0,2025-08-22,Oeste
+C097,Tienda Fisica,Sueter,3,40.0,2025-09-19,Sur
+C098,Online,Camiseta,1,20.0,2024-11-10,Norte
+C099,Online,Camiseta,2,20.0,2025-07-22,Oeste
+C100,Online,Blusa,2,25.0,2024-12-10,Sur
+C101,Online,Camisa Formal,1,60.0,2025-05-03,Sur
+C102,Online,Traje,1,150.0,2025-10-10,Norte
+C103,Online,Sueter,3,40.0,2024-12-03,Sur
+C104,Online,Traje,2,150.0,2025-08-28,Oeste
+C105,Online,Vestido,3,35.0,2025-05-03,Sur
+C106,Online,Jeans,3,50.0,2025-09-27,Sur
+C107,Tienda Fisica,Camiseta,3,20.0,2025-10-16,Oeste
+C108,Online,Vestido,1,35.0,2025-06-28,Norte
+C109,Tienda Fisica,Chaqueta,3,80.0,2025-09-07,Sur
+C110,Online,Sueter,1,40.0,2025-09-20,Oeste
+C111,Tienda Fisica,Camisa Formal,1,60.0,2025-05-06,Norte
+C112,Tienda Fisica,Vestido,2,35.0,2025-01-26,Norte
+C113,Online,Camisa Formal,1,60.0,2024-11-28,Este
+C114,Online,Blusa,3,25.0,2024-12-13,Este
+C115,Tienda Fisica,Pantalon,1,45.0,2025-04-24,Oeste
+C116,Tienda Fisica,Vestido,2,35.0,2025-05-06,Este
+C117,Online,Vestido,3,35.0,2025-09-09,Oeste
+C118,Tienda Fisica,Chaqueta,3,80.0,2024-12-03,Sur
+C119,Tienda Fisica,Vestido,2,35.0,2025-01-30,Este
+C120,Online,Vestido,3,35.0,2025-07-13,Este
+C121,Online,Sueter,3,40.0,2025-03-07,Sur
+C122,Tienda Fisica,Vestido,3,35.0,2025-05-28,Norte
+C123,Online,Traje,1,150.0,2025-06-15,Sur
+C124,Tienda Fisica,Camiseta,1,20.0,2025-04-16,Norte
+C125,Tienda Fisica,Camisa Formal,1,60.0,2025-03-04,Norte
+C126,Online,Camiseta,1,20.0,2024-11-25,Sur
+C127,Online,Chaqueta,2,80.0,2025-04-14,Este
+C128,Tienda Fisica,Sueter,1,40.0,2025-06-18,Norte
+C129,Online,Sueter,3,40.0,2025-05-13,Oeste
+C130,Online,Vestido,3,35.0,2024-12-25,Norte
+C131,Tienda Fisica,Pantalon,2,45.0,2025-09-10,Oeste
+C132,Online,Camisa Formal,3,60.0,2024-10-30,Sur
+C133,Online,Chaqueta,3,80.0,2025-09-25,Este
+C134,Online,Camisa Formal,2,60.0,2025-10-01,Este
+C135,Tienda Fisica,Jeans,1,50.0,2025-10-08,Sur
+C136,Tienda Fisica,Camiseta,1,20.0,2025-01-13,Norte
+C137,Online,Vestido,1,35.0,2025-07-15,Norte
+C138,Online,Sueter,2,40.0,2025-06-14,Este
+C139,Tienda Fisica,Vestido,2,35.0,2025-01-16,Oeste
+C140,Tienda Fisica,Traje,1,150.0,2025-08-27,Norte
+C141,Online,Camisa Formal,3,60.0,2025-05-06,Este
+C142,Tienda Fisica,Jeans,2,50.0,2025-03-03,Este
+C143,Online,Blusa,2,25.0,2024-10-29,Norte
+C144,Tienda Fisica,Camiseta,1,20.0,2025-06-26,Este
+C145,Online,Traje,1,150.0,2025-03-28,Sur
+C146,Tienda Fisica,Jeans,1,50.0,2025-10-13,Oeste
+C147,Tienda Fisica,Vestido,2,35.0,2025-03-14,Sur
+C148,Tienda Fisica,Camiseta,1,20.0,2024-12-05,Norte
+C149,Tienda Fisica,Vestido,2,35.0,2024-12-25,Este
+C150,Online,Traje,1,150.0,2025-02-05,Norte
+C151,Tienda Fisica,Sueter,1,40.0,2025-06-09,Este
+C152,Tienda Fisica,Camiseta,3,20.0,2025-10-05,Este
+C153,Online,Pantalon,2,45.0,2025-07-25,Norte
+C154,Tienda Fisica,Camisa Formal,1,60.0,2025-04-04,Oeste
+C155,Online,Chaqueta,3,80.0,2025-03-05,Sur
+C156,Online,Pantalon,2,45.0,2025-09-12,Oeste
+C157,Tienda Fisica,Traje,3,150.0,2024-12-23,Este
+C158,Tienda Fisica,Blusa,2,25.0,2025-10-11,Norte
+C159,Tienda Fisica,Traje,1,150.0,2025-09-17,Este
+C160,Online,Blusa,2,25.0,2025-02-27,Sur
+C161,Online,Traje,3,150.0,2025-01-23,Oeste
+C162,Tienda Fisica,Sueter,2,40.0,2025-07-06,Oeste
+C163,Tienda Fisica,Vestido,1,35.0,2025-06-10,Norte
+C164,Online,Sueter,3,40.0,2024-11-14,Sur
+C165,Tienda Fisica,Chaqueta,2,80.0,2025-08-16,Norte
+C166,Tienda Fisica,Chaqueta,1,80.0,2025-09-06,Oeste
+C167,Online,Jeans,1,50.0,2025-05-08,Este
+C168,Tienda Fisica,Jeans,3,50.0,2025-10-13,Este
+C169,Tienda Fisica,Camiseta,1,20.0,2025-08-09,Oeste
+C170,Online,Sueter,2,40.0,2025-09-14,Oeste
+C171,Online,Pantalon,1,45.0,2024-11-15,Norte
+C172,Tienda Fisica,Camiseta,2,20.0,2025-02-18,Este
+C173,Tienda Fisica,Chaqueta,2,80.0,2025-06-22,Sur
+C174,Online,Vestido,3,35.0,2025-03-25,Norte
+C175,Tienda Fisica,Vestido,3,35.0,2025-08-15,Norte
+C176,Online,Jeans,3,50.0,2025-10-05,Oeste
+C177,Online,Jeans,3,50.0,2025-03-20,Norte
+C178,Tienda Fisica,Traje,3,150.0,2024-11-17,Este
+C179,Online,Pantalon,3,45.0,2025-03-12,Oeste
+C180,Tienda Fisica,Vestido,2,35.0,2025-05-14,Norte
+C181,Online,Vestido,1,35.0,2025-06-07,Este
+C182,Tienda Fisica,Jeans,3,50.0,2025-07-23,Oeste
+C183,Online,Jeans,1,50.0,2025-03-08,Sur
+C184,Tienda Fisica,Sueter,2,40.0,2025-08-11,Sur
+C185,Tienda Fisica,Traje,2,150.0,2025-03-26,Sur
+C186,Online,Blusa,1,25.0,2025-05-15,Norte
+C187,Online,Jeans,2,50.0,2025-03-05,Oeste
+C188,Online,Chaqueta,3,80.0,2024-12-21,Oeste
+C189,Online,Camisa Formal,2,60.0,2025-10-11,Oeste
+C190,Tienda Fisica,Chaqueta,3,80.0,2025-03-15,Este
+C191,Tienda Fisica,Camisa Formal,3,60.0,2025-10-17,Este
+C192,Online,Camisa Formal,3,60.0,2025-02-21,Sur
+C193,Tienda Fisica,Vestido,1,35.0,2025-07-18,Este
+C194,Tienda Fisica,Camiseta,2,20.0,2025-03-19,Oeste
+C195,Online,Sueter,2,40.0,2025-07-28,Sur
+C196,Online,Vestido,2,35.0,2025-01-27,Sur
+C197,Online,Jeans,1,50.0,2025-10-24,Este
+C198,Tienda Fisica,Camisa Formal,2,60.0,2025-03-13,Oeste
+C199,Tienda Fisica,Camisa Formal,3,60.0,2025-08-06,Oeste
+C200,Tienda Fisica,Pantalon,3,45.0,2024-11-07,Oeste
+C201,Tienda Fisica,Chaqueta,2,80.0,2025-10-20,Este
+C202,Tienda Fisica,Traje,1,150.0,2025-04-19,Norte
+C203,Online,Chaqueta,1,80.0,2025-09-08,Norte
+C204,Tienda Fisica,Traje,2,150.0,2025-02-25,Sur
+C205,Online,Blusa,2,25.0,2024-11-20,Oeste
+C206,Tienda Fisica,Vestido,3,35.0,2024-12-25,Este
+C207,Online,Pantalon,3,45.0,2025-03-24,Norte
+C208,Tienda Fisica,Vestido,1,35.0,2025-10-11,Este
+C209,Online,Camisa Formal,2,60.0,2025-01-29,Este
+C210,Online,Traje,2,150.0,2025-04-25,Sur
+C211,Online,Chaqueta,1,80.0,2025-08-03,Oeste
+C212,Online,Camiseta,2,20.0,2025-07-01,Sur
+C213,Tienda Fisica,Camisa Formal,1,60.0,2025-08-20,Norte
+C214,Tienda Fisica,Blusa,1,25.0,2025-03-08,Oeste
+C215,Online,Jeans,1,50.0,2024-11-05,Sur
+C216,Online,Camisa Formal,1,60.0,2024-11-15,Oeste
+C217,Tienda Fisica,Camisa Formal,2,60.0,2025-04-15,Oeste
+C218,Online,Blusa,1,25.0,2025-08-30,Este
+C219,Tienda Fisica,Blusa,3,25.0,2025-05-21,Sur
+C220,Tienda Fisica,Blusa,1,25.0,2025-06-16,Sur
+C221,Online,Jeans,3,50.0,2025-03-20,Sur
+C222,Tienda Fisica,Blusa,3,25.0,2025-08-30,Oeste
+C223,Tienda Fisica,Traje,1,150.0,2025-08-25,Norte
+C224,Tienda Fisica,Vestido,2,35.0,2025-08-08,Sur
+C225,Online,Camisa Formal,3,60.0,2025-02-13,Este
+C226,Tienda Fisica,Blusa,2,25.0,2025-10-28,Oeste
+C227,Tienda Fisica,Sueter,3,40.0,2025-10-10,Este
+C228,Online,Camiseta,1,20.0,2025-04-14,Norte
+C229,Tienda Fisica,Pantalon,2,45.0,2025-02-28,Este
+C230,Tienda Fisica,Chaqueta,1,80.0,2025-08-31,Norte
+C231,Tienda Fisica,Traje,3,150.0,2024-12-18,Sur
+C232,Tienda Fisica,Traje,1,150.0,2024-12-05,Norte
+C233,Tienda Fisica,Vestido,3,35.0,2025-10-18,Oeste
+C234,Tienda Fisica,Camiseta,1,20.0,2024-11-01,Este
+C235,Online,Blusa,2,25.0,2025-05-25,Oeste
+C236,Online,Pantalon,2,45.0,2025-02-23,Este
+C237,Online,Sueter,2,40.0,2025-03-21,Este
+C238,Online,Sueter,3,40.0,2024-11-14,Sur
+C239,Tienda Fisica,Camiseta,1,20.0,2025-09-05,Oeste
+C240,Tienda Fisica,Camiseta,2,20.0,2025-07-13,Oeste
+C241,Tienda Fisica,Vestido,2,35.0,2025-05-12,Sur
+C242,Online,Vestido,2,35.0,2025-01-28,Sur
+C243,Tienda Fisica,Blusa,3,25.0,2025-09-07,Este
+C244,Tienda Fisica,Chaqueta,1,80.0,2024-12-04,Oeste
+C245,Tienda Fisica,Chaqueta,2,80.0,2025-02-13,Sur
+C246,Tienda Fisica,Sueter,2,40.0,2024-12-18,Oeste
+C247,Tienda Fisica,Jeans,2,50.0,2025-05-03,Oeste
+C248,Tienda Fisica,Camisa Formal,2,60.0,2024-11-26,Norte
+C249,Online,Camisa Formal,1,60.0,2025-07-30,Oeste
+C250,Tienda Fisica,Blusa,2,25.0,2025-01-10,Oeste
+C251,Tienda Fisica,Traje,2,150.0,2024-11-22,Norte
+C252,Online,Pantalon,3,45.0,2025-07-20,Oeste
+C253,Tienda Fisica,Sueter,3,40.0,2025-07-21,Norte
+C254,Tienda Fisica,Sueter,2,40.0,2025-07-13,Norte
+C255,Online,Chaqueta,3,80.0,2025-10-07,Norte
+C256,Online,Vestido,1,35.0,2025-07-29,Norte
+C257,Online,Sueter,2,40.0,2025-02-26,Sur
+C258,Online,Pantalon,3,45.0,2025-10-21,Norte
+C259,Tienda Fisica,Sueter,1,40.0,2024-11-30,Norte
+C260,Tienda Fisica,Traje,2,150.0,2025-03-29,Este
+C261,Tienda Fisica,Traje,1,150.0,2025-01-04,Norte
+C262,Tienda Fisica,Vestido,1,35.0,2025-04-11,Sur
+C263,Online,Camisa Formal,2,60.0,2025-07-05,Este
+C264,Tienda Fisica,Vestido,3,35.0,2025-05-21,Sur
+C265,Tienda Fisica,Camisa Formal,2,60.0,2025-02-17,Norte
+C266,Tienda Fisica,Sueter,3,40.0,2024-11-24,Sur
+C267,Tienda Fisica,Traje,1,150.0,2024-11-19,Sur
+C268,Tienda Fisica,Jeans,1,50.0,2025-02-13,Oeste
+C269,Tienda Fisica,Camisa Formal,3,60.0,2025-07-03,Norte
+C270,Online,Chaqueta,1,80.0,2025-08-05,Este
+C271,Online,Jeans,2,50.0,2024-11-13,Este
+C272,Tienda Fisica,Camisa Formal,3,60.0,2025-03-09,Norte
+C273,Tienda Fisica,Vestido,3,35.0,2025-07-28,Oeste
+C274,Tienda Fisica,Blusa,2,25.0,2025-08-01,Norte
+C275,Tienda Fisica,Traje,3,150.0,2024-12-03,Oeste
+C276,Online,Camiseta,3,20.0,2025-04-23,Norte
+C277,Tienda Fisica,Traje,2,150.0,2024-12-28,Sur
+C278,Online,Chaqueta,1,80.0,2025-02-15,Oeste
+C279,Online,Pantalon,3,45.0,2025-10-20,Oeste
+C280,Online,Traje,2,150.0,2025-03-01,Este
+C281,Tienda Fisica,Jeans,3,50.0,2025-04-22,Norte
+C282,Tienda Fisica,Sueter,2,40.0,2025-01-15,Sur
+C283,Tienda Fisica,Vestido,2,35.0,2025-05-25,Sur
+C284,Tienda Fisica,Chaqueta,2,80.0,2025-04-09,Oeste
+C285,Tienda Fisica,Sueter,2,40.0,2025-02-23,Oeste
+C286,Online,Sueter,1,40.0,2025-03-23,Sur
+C287,Tienda Fisica,Pantalon,3,45.0,2025-02-17,Oeste
+C288,Tienda Fisica,Pantalon,3,45.0,2025-06-01,Sur
+C289,Tienda Fisica,Sueter,2,40.0,2025-06-04,Este
+C290,Tienda Fisica,Camiseta,3,20.0,2025-10-27,Este
+C291,Online,Sueter,2,40.0,2025-09-08,Oeste
+C292,Online,Pantalon,1,45.0,2025-06-20,Este
+C293,Tienda Fisica,Jeans,2,50.0,2025-06-10,Sur
+C294,Online,Chaqueta,2,80.0,2025-08-28,Oeste
+C295,Online,Jeans,3,50.0,2025-03-11,Norte
+C296,Tienda Fisica,Traje,3,150.0,2025-09-11,Norte
+C297,Tienda Fisica,Blusa,1,25.0,2025-05-27,Este
+C298,Tienda Fisica,Sueter,3,40.0,2025-08-16,Sur
+C299,Online,Camisa Formal,3,60.0,2025-01-17,Norte
+C300,Tienda Fisica,Vestido,1,35.0,2025-01-05,Sur
+C301,Tienda Fisica,Camiseta,3,20.0,2024-12-19,Oeste
+C302,Online,Pantalon,2,45.0,2025-03-19,Sur
+C303,Online,Chaqueta,1,80.0,2025-08-15,Sur
+C304,Online,Vestido,2,35.0,2025-09-27,Sur
+C305,Tienda Fisica,Camiseta,1,20.0,2025-04-06,Oeste
+C306,Tienda Fisica,Traje,2,150.0,2025-02-13,Sur
+C307,Online,Camisa Formal,2,60.0,2025-03-21,Oeste
+C308,Online,Camiseta,3,20.0,2025-10-26,Sur
+C309,Tienda Fisica,Traje,3,150.0,2024-12-14,Norte
+C310,Online,Blusa,3,25.0,2025-01-13,Este
+C311,Online,Pantalon,1,45.0,2025-01-12,Oeste
+C312,Online,Pantalon,3,45.0,2025-08-17,Sur
+C313,Online,Vestido,3,35.0,2025-01-19,Este
+C314,Online,Traje,2,150.0,2025-06-14,Oeste
+C315,Tienda Fisica,Traje,3,150.0,2025-01-15,Oeste
+C316,Online,Sueter,3,40.0,2025-05-13,Sur
+C317,Tienda Fisica,Jeans,2,50.0,2025-04-22,Sur
+C318,Online,Sueter,2,40.0,2024-11-22,Oeste
+C319,Online,Camiseta,2,20.0,2024-12-02,Norte
+C320,Tienda Fisica,Vestido,2,35.0,2024-11-08,Norte
+C321,Tienda Fisica,Chaqueta,1,80.0,2024-12-31,Norte
+C322,Tienda Fisica,Sueter,2,40.0,2025-03-12,Norte
+C323,Tienda Fisica,Chaqueta,1,80.0,2025-09-01,Sur
+C324,Online,Traje,2,150.0,2025-08-16,Sur
+C325,Tienda Fisica,Blusa,1,25.0,2025-08-03,Norte
+C326,Online,Vestido,1,35.0,2025-05-29,Oeste
+C327,Online,Traje,2,150.0,2025-01-30,Este
+C328,Online,Vestido,3,35.0,2025-04-06,Norte
+C329,Online,Jeans,1,50.0,2025-01-10,Norte
+C330,Tienda Fisica,Chaqueta,3,80.0,2025-06-01,Norte
+C331,Tienda Fisica,Pantalon,1,45.0,2025-09-18,Norte
+C332,Tienda Fisica,Sueter,3,40.0,2024-12-22,Norte
+C333,Tienda Fisica,Camiseta,1,20.0,2025-03-14,Este
+C334,Tienda Fisica,Pantalon,1,45.0,2025-01-12,Norte
+C335,Online,Jeans,1,50.0,2025-09-24,Este
+C336,Online,Camiseta,1,20.0,2025-03-23,Oeste
+C337,Tienda Fisica,Blusa,3,25.0,2024-12-28,Norte
+C338,Online,Vestido,1,35.0,2025-05-23,Norte
+C339,Tienda Fisica,Camiseta,2,20.0,2024-11-12,Oeste
+C340,Online,Traje,1,150.0,2025-02-09,Norte
+C341,Online,Blusa,1,25.0,2025-04-29,Norte
+C342,Online,Blusa,3,25.0,2025-09-28,Norte
+C343,Online,Sueter,3,40.0,2024-12-04,Oeste
+C344,Tienda Fisica,Vestido,1,35.0,2025-02-22,Norte
+C345,Tienda Fisica,Camisa Formal,3,60.0,2025-09-21,Norte
+C346,Online,Sueter,2,40.0,2025-10-06,Oeste
+C347,Online,Camiseta,1,20.0,2025-07-31,Norte
+C348,Tienda Fisica,Sueter,1,40.0,2025-09-11,Sur
+C349,Online,Pantalon,2,45.0,2024-12-31,Oeste
+C350,Tienda Fisica,Vestido,3,35.0,2024-12-26,Norte
+C351,Online,Chaqueta,3,80.0,2025-02-08,Norte
+C352,Tienda Fisica,Camisa Formal,3,60.0,2024-11-13,Norte
+C353,Online,Vestido,1,35.0,2024-11-14,Oeste
+C354,Tienda Fisica,Camisa Formal,1,60.0,2024-12-21,Oeste
+C355,Tienda Fisica,Sueter,1,40.0,2025-03-28,Oeste
+C356,Online,Blusa,1,25.0,2025-02-11,Este
+C357,Tienda Fisica,Camisa Formal,3,60.0,2025-01-30,Oeste
+C358,Online,Blusa,2,25.0,2025-01-01,Este
+C359,Tienda Fisica,Chaqueta,3,80.0,2025-08-23,Sur
+C360,Tienda Fisica,Chaqueta,2,80.0,2025-09-16,Sur
+C361,Online,Vestido,1,35.0,2025-04-07,Sur
+C362,Online,Pantalon,3,45.0,2024-12-17,Norte
+C363,Tienda Fisica,Pantalon,3,45.0,2024-12-18,Oeste
+C364,Online,Camiseta,3,20.0,2025-08-09,Sur
+C365,Online,Jeans,2,50.0,2025-03-27,Oeste
+C366,Online,Camisa Formal,1,60.0,2025-02-02,Norte
+C367,Online,Jeans,2,50.0,2025-09-09,Oeste
+C368,Tienda Fisica,Vestido,2,35.0,2025-01-10,Oeste
+C369,Online,Camisa Formal,3,60.0,2024-12-14,Sur
+C370,Tienda Fisica,Vestido,2,35.0,2025-07-13,Sur
+C371,Tienda Fisica,Vestido,2,35.0,2025-02-15,Oeste
+C372,Online,Pantalon,2,45.0,2025-10-20,Este
+C373,Online,Chaqueta,1,80.0,2024-12-28,Sur
+C374,Online,Vestido,1,35.0,2025-01-01,Norte
+C375,Online,Pantalon,1,45.0,2025-03-12,Sur
+C376,Online,Traje,3,150.0,2025-07-14,Norte
+C377,Online,Jeans,3,50.0,2025-08-15,Este
+C378,Online,Vestido,3,35.0,2025-06-21,Oeste
+C379,Online,Traje,2,150.0,2025-09-20,Norte
+C380,Tienda Fisica,Chaqueta,1,80.0,2025-09-27,Oeste
+C381,Online,Traje,1,150.0,2025-08-07,Este
+C382,Online,Sueter,1,40.0,2025-05-23,Oeste
+C383,Tienda Fisica,Jeans,1,50.0,2025-06-02,Sur
+C384,Online,Chaqueta,2,80.0,2025-08-31,Sur
+C385,Tienda Fisica,Jeans,2,50.0,2025-01-31,Este
+C386,Tienda Fisica,Vestido,1,35.0,2025-03-10,Oeste
+C387,Tienda Fisica,Pantalon,2,45.0,2025-04-24,Norte
+C388,Online,Chaqueta,2,80.0,2025-05-17,Norte
+C389,Online,Blusa,2,25.0,2025-05-24,Norte
+C390,Tienda Fisica,Camisa Formal,2,60.0,2024-12-09,Este
+C391,Online,Sueter,1,40.0,2024-12-05,Oeste
+C392,Tienda Fisica,Traje,2,150.0,2025-05-06,Sur
+C393,Online,Blusa,3,25.0,2025-03-08,Sur
+C394,Online,Chaqueta,1,80.0,2025-01-03,Oeste
+C395,Tienda Fisica,Pantalon,2,45.0,2025-05-01,Oeste
+C396,Tienda Fisica,Camiseta,2,20.0,2025-04-18,Este
+C397,Online,Chaqueta,1,80.0,2025-03-24,Oeste
+C398,Online,Vestido,1,35.0,2025-09-28,Oeste
+C399,Tienda Fisica,Sueter,2,40.0,2025-08-26,Sur
+C400,Online,Blusa,1,25.0,2025-10-04,Sur
+C401,Online,Camisa Formal,1,60.0,2025-02-17,Norte
+C402,Online,Camisa Formal,1,60.0,2025-06-06,Sur
+C403,Tienda Fisica,Chaqueta,2,80.0,2024-11-04,Este
+C404,Tienda Fisica,Blusa,3,25.0,2025-05-14,Sur
+C405,Online,Jeans,1,50.0,2024-11-10,Sur
+C406,Online,Chaqueta,3,80.0,2025-06-14,Sur
+C407,Tienda Fisica,Chaqueta,1,80.0,2025-09-19,Oeste
+C408,Tienda Fisica,Camisa Formal,1,60.0,2025-09-27,Norte
+C409,Tienda Fisica,Chaqueta,1,80.0,2024-12-23,Norte
+C410,Tienda Fisica,Blusa,1,25.0,2025-05-08,Sur
+C411,Online,Camisa Formal,1,60.0,2024-11-29,Este
+C412,Online,Pantalon,2,45.0,2025-09-28,Este
+C413,Online,Sueter,3,40.0,2025-10-26,Oeste
+C414,Online,Jeans,2,50.0,2025-10-23,Norte
+C415,Tienda Fisica,Camiseta,3,20.0,2025-01-26,Norte
+C416,Tienda Fisica,Jeans,2,50.0,2025-06-02,Oeste
+C417,Tienda Fisica,Blusa,3,25.0,2025-01-05,Sur
+C418,Tienda Fisica,Blusa,3,25.0,2025-05-27,Oeste
+C419,Online,Camiseta,1,20.0,2025-05-10,Oeste
+C420,Online,Jeans,3,50.0,2025-09-22,Norte
+C421,Online,Jeans,1,50.0,2025-09-08,Sur
+C422,Tienda Fisica,Vestido,1,35.0,2024-12-19,Sur
+C423,Tienda Fisica,Camiseta,2,20.0,2025-04-02,Este
+C424,Tienda Fisica,Pantalon,3,45.0,2025-06-27,Oeste
+C425,Online,Camiseta,2,20.0,2025-04-20,Este
+C426,Tienda Fisica,Camisa Formal,3,60.0,2025-09-21,Este
+C427,Online,Pantalon,1,45.0,2025-09-15,Oeste
+C428,Online,Sueter,3,40.0,2025-04-04,Este
+C429,Tienda Fisica,Blusa,3,25.0,2025-05-05,Norte
+C430,Online,Pantalon,1,45.0,2025-04-12,Sur
+C431,Tienda Fisica,Pantalon,3,45.0,2025-09-17,Norte
+C432,Tienda Fisica,Blusa,3,25.0,2025-03-04,Oeste
+C433,Online,Vestido,2,35.0,2024-12-27,Oeste
+C434,Online,Pantalon,3,45.0,2025-09-03,Norte
+C435,Online,Camiseta,1,20.0,2025-02-14,Este
+C436,Tienda Fisica,Traje,3,150.0,2024-12-08,Sur
+C437,Online,Camiseta,2,20.0,2025-05-22,Oeste
+C438,Tienda Fisica,Vestido,2,35.0,2025-07-22,Norte
+C439,Tienda Fisica,Jeans,2,50.0,2024-11-22,Norte
+C440,Tienda Fisica,Camiseta,3,20.0,2025-06-13,Oeste
+C441,Tienda Fisica,Chaqueta,2,80.0,2025-05-11,Sur
+C442,Online,Camiseta,3,20.0,2025-09-04,Oeste
+C443,Online,Traje,2,150.0,2025-07-19,Oeste
+C444,Online,Camisa Formal,1,60.0,2025-10-06,Oeste
+C445,Tienda Fisica,Traje,1,150.0,2025-08-01,Norte
+C446,Online,Camisa Formal,3,60.0,2024-11-11,Sur
+C447,Online,Traje,1,150.0,2024-11-07,Este
+C448,Tienda Fisica,Jeans,1,50.0,2025-07-18,Oeste
+C449,Online,Vestido,2,35.0,2025-08-18,Este
+C450,Online,Chaqueta,1,80.0,2025-04-10,Este
+C451,Online,Traje,1,150.0,2025-08-14,Este
+C452,Online,Sueter,3,40.0,2025-05-09,Este
+C453,Online,Pantalon,2,45.0,2024-12-19,Sur
+C454,Online,Vestido,3,35.0,2025-05-10,Oeste
+C455,Online,Traje,2,150.0,2025-10-20,Oeste
+C456,Online,Blusa,2,25.0,2025-03-21,Norte
+C457,Online,Jeans,3,50.0,2025-10-25,Este
+C458,Online,Blusa,2,25.0,2025-02-01,Norte
+C459,Tienda Fisica,Jeans,2,50.0,2024-11-14,Sur
+C460,Tienda Fisica,Vestido,3,35.0,2025-07-09,Este
+C461,Online,Sueter,2,40.0,2025-10-09,Sur
+C462,Tienda Fisica,Jeans,1,50.0,2025-09-28,Este
+C463,Online,Pantalon,3,45.0,2024-12-08,Norte
+C464,Tienda Fisica,Pantalon,1,45.0,2025-10-29,Oeste
+C465,Tienda Fisica,Pantalon,2,45.0,2024-11-13,Oeste
+C466,Tienda Fisica,Camisa Formal,3,60.0,2025-10-07,Oeste
+C467,Online,Camisa Formal,2,60.0,2025-10-19,Este
+C468,Tienda Fisica,Vestido,1,35.0,2025-01-22,Sur
+C469,Online,Chaqueta,3,80.0,2025-10-01,Norte
+C470,Online,Camisa Formal,1,60.0,2025-09-09,Norte
+C471,Tienda Fisica,Chaqueta,3,80.0,2025-05-05,Este
+C472,Online,Camiseta,1,20.0,2025-02-01,Norte
+C473,Tienda Fisica,Pantalon,1,45.0,2024-11-12,Sur
+C474,Online,Vestido,3,35.0,2025-04-21,Norte
+C475,Tienda Fisica,Camiseta,3,20.0,2025-10-28,Oeste
+C476,Online,Camisa Formal,3,60.0,2025-09-17,Norte
+C477,Online,Blusa,1,25.0,2025-04-14,Oeste
+C478,Tienda Fisica,Blusa,1,25.0,2025-09-01,Oeste
+C479,Online,Pantalon,2,45.0,2025-02-03,Este
+C480,Tienda Fisica,Pantalon,1,45.0,2024-11-15,Sur
+C481,Tienda Fisica,Jeans,1,50.0,2024-11-18,Norte
+C482,Tienda Fisica,Jeans,3,50.0,2025-02-03,Sur
+C483,Tienda Fisica,Camiseta,1,20.0,2024-11-12,Norte
+C484,Online,Pantalon,1,45.0,2025-09-09,Oeste
+C485,Tienda Fisica,Pantalon,2,45.0,2025-07-22,Norte
+C486,Online,Vestido,3,35.0,2025-09-04,Sur
+C487,Tienda Fisica,Chaqueta,1,80.0,2025-02-07,Norte
+C488,Tienda Fisica,Jeans,2,50.0,2025-01-10,Este
+C489,Online,Camisa Formal,2,60.0,2025-02-03,Este
+C490,Online,Camiseta,1,20.0,2025-06-18,Norte
+C491,Tienda Fisica,Sueter,1,40.0,2025-06-18,Sur
+C492,Tienda Fisica,Camiseta,2,20.0,2025-09-28,Oeste
+C493,Online,Camisa Formal,1,60.0,2024-11-02,Oeste
+C494,Tienda Fisica,Pantalon,2,45.0,2025-05-02,Sur
+C495,Online,Traje,2,150.0,2024-11-17,Este
+C496,Online,Jeans,3,50.0,2025-07-29,Sur
+C497,Online,Vestido,2,35.0,2025-09-26,Oeste
+C498,Online,Pantalon,3,45.0,2025-09-12,Norte
+C499,Tienda Fisica,Camiseta,1,20.0,2025-07-23,Este
+C500,Online,Camisa Formal,2,60.0,2025-02-12,Este
